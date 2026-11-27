@@ -177,21 +177,19 @@ results are updated.
 
 ## Adding new runtime version
 
-### Node.js runtime
+The benchmarked Node.js, Bun and Deno versions are all listed in
+[`runtimes.json`](runtimes.json), and nowhere else: the CI matrices in
+`.github/workflows/pr.yml` and `.github/workflows/release.yml`, the versions
+the results page loads and the preview graph all read them from there.
 
-* update Node.js version matrix in `.github/workflows/pr.yml` and `.github/workflows/release.yml`
-* update `NODE_VERSIONS` in `docs/src/App.tsx`
-* optionally set `NODE_VERSION_FOR_PREVIEW` in `benchmarks/helpers/main.ts`
-
-### Bun runtime
-
-* update bun version matrix in `.github/workflows/pr.yml` and `.github/workflows/release.yml`
-* update `BUN_VERSIONS` in `docs/src/App.tsx`
-
-### Deno runtime
-
-* update Deno version matrix in `.github/workflows/pr.yml` and `.github/workflows/release.yml`
-* update `DENO_VERSIONS` in `docs/src/App.tsx`
+* Each entry is a version as accepted by the runtime's GitHub setup action
+  (`actions/setup-node`, `oven-sh/setup-bun`, `denoland/setup-deno`), such as
+  `26.x` for Node.js.
+* Results are stored per Node.js and Deno major version, and per Bun
+  major.minor version (e.g. `docs/results/bun-1.2.json`), so list at most one
+  version for each of those.
+* The first Node.js version is the one the preview graph in this readme is
+  generated from, and the one the results page selects by default.
 
 ## Test cases
 

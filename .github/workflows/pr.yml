@@ -7,15 +7,36 @@ on:
   - pull_request
 
 jobs:
+  # Reads the benchmarked runtime versions from runtimes.json, the one place
+  # they are defined, for the matrices below.
+  runtimes:
+    runs-on: ubuntu-latest
+
+    outputs:
+      node: ${{ steps.read.outputs.node }}
+      bun: ${{ steps.read.outputs.bun }}
+      deno: ${{ steps.read.outputs.deno }}
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: runtimes.json
+          sparse-checkout-cone-mode: false
+
+      - id: read
+        run: |
+          for runtime in node bun deno; do
+            echo "$runtime=$(jq -c ".$runtime" runtimes.json)" >> "$GITHUB_OUTPUT"
+          done
+
   build:
+    needs: runtimes
     runs-on: ubuntu-latest
 
     strategy:
       max-parallel: 3
       matrix:
-        node-version:
-          - 24.x
-          - 26.x
+        node-version: ${{ fromJSON(needs.runtimes.outputs.node) }}
 
     steps:
       - uses: actions/checkout@v4
@@ -49,14 +70,13 @@ jobs:
       - name: test
         run: npm test
   build-bun:
-    needs: build
+    needs: [runtimes, build]
     runs-on: ubuntu-latest
 
     strategy:
         max-parallel: 3
         matrix:
-          bun-version:
-            - 1.2.12
+          bun-version: ${{ fromJSON(needs.runtimes.outputs.bun) }}
 
     steps:
       - uses: actions/checkout@v4
@@ -78,14 +98,13 @@ jobs:
       - name: test
         run: bun test
   build-deno:
-    needs: build
+    needs: [runtimes, build]
     runs-on: ubuntu-latest
 
     strategy:
         max-parallel: 3
         matrix:
-          deno-version:
-            - 2.1.9
+          deno-version: ${{ fromJSON(needs.runtimes.outputs.deno) }}
 
     steps:
       - uses: actions/checkout@v4

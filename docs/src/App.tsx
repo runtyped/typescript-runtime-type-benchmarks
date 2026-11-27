@@ -2,14 +2,17 @@ import { Component, type ComponentChildren, createRef } from 'preact';
 import * as vega from 'vega';
 import * as vegaLite from 'vega-lite';
 import { CHART } from './theme.js';
+import RUNTIMES from '../../runtimes.json';
 
-// which results are attempted to load
-// the first is selected automatically
-const NODE_VERSIONS = [26, 24];
+// which results are attempted to load, from the versions CI benchmarks (see
+// runtimes.json at the repository root), as used in the results file names:
+// the major version for Node.js and Deno, and major.minor for Bun
+// the first Node.js version is selected automatically
+const NODE_VERSIONS = RUNTIMES.node.map(v => parseInt(v));
 
-const BUN_VERSIONS = [1.2];
+const BUN_VERSIONS = RUNTIMES.bun.map(v => parseFloat(v));
 
-const DENO_VERSIONS = [2];
+const DENO_VERSIONS = RUNTIMES.deno.map(v => parseInt(v));
 
 interface BenchmarkResponse {
   results: BenchmarkResult[];

@@ -15,6 +15,7 @@ on:
       - package.json
       - package-lock.json
       - bun.lock
+      - runtimes.json
 
 # The benchmark jobs install and run many third-party packages, so they only
 # get read access. Only the publish job, which commits their results, can
@@ -23,21 +24,39 @@ permissions:
   contents: read
 
 jobs:
+  # Reads the benchmarked runtime versions from runtimes.json, the one place
+  # they are defined, for the matrices below.
+  runtimes:
+    runs-on: ubuntu-latest
+
+    outputs:
+      node: ${{ steps.read.outputs.node }}
+      bun: ${{ steps.read.outputs.bun }}
+      deno: ${{ steps.read.outputs.deno }}
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: runtimes.json
+          sparse-checkout-cone-mode: false
+
+      - id: read
+        run: |
+          for runtime in node bun deno; do
+            echo "$runtime=$(jq -c ".$runtime" runtimes.json)" >> "$GITHUB_OUTPUT"
+          done
+
   build:
     name: "Node ${{ matrix.node-version }}"
+
+    needs: runtimes
 
     runs-on: ubuntu-latest
 
     strategy:
       max-parallel: 1
       matrix:
-        # benchmarked node versions must be kept in sync with:
-        #  - node-version matrix in pr.yml
-        #  - NODE_VERSIONS in app.tsx
-        #  - NODE_VERSION_FOR_PREVIEW in main.ts
-        node-version:
-          - 24.x
-          - 26.x
+        node-version: ${{ fromJSON(needs.runtimes.outputs.node) }}
 
     steps:
       - uses: actions/checkout@v4
@@ -91,13 +110,14 @@ jobs:
   build-bun:
     name: "Bun ${{ matrix.bun-version }}"
 
+    needs: runtimes
+
     runs-on: ubuntu-latest
 
     strategy:
       max-parallel: 1
       matrix:
-        bun-version:
-            - 1.2.12
+        bun-version: ${{ fromJSON(needs.runtimes.outputs.bun) }}
 
     steps:
       - uses: actions/checkout@v4
@@ -139,13 +159,14 @@ jobs:
   build-deno:
     name: "Deno ${{ matrix.deno-version }}"
 
+    needs: runtimes
+
     runs-on: ubuntu-latest
 
     strategy:
       max-parallel: 1
       matrix:
-        deno-version:
-            - 2.1.9
+        deno-version: ${{ fromJSON(needs.runtimes.outputs.deno) }}
 
     steps:
       - uses: actions/checkout@v4

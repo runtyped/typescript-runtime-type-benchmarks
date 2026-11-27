@@ -47,7 +47,13 @@ function getRuntimeWithVersion() {
 const DOCS_DIR = join(pathFromStack().dirpath, '../../docs');
 const { RUNTIME, RUNTIME_VERSION } = getRuntimeWithVersion();
 const RUNTIME_FOR_PREVIEW = 'node';
-const NODE_VERSION_FOR_PREVIEW = 26;
+
+// The runtime versions benchmarked by CI, see runtimes.json. The preview svg
+// is generated from the first Node.js version listed there.
+const RUNTIMES: { node: string[] } = JSON.parse(
+  readFileSync(join(pathFromStack().dirpath, '../../runtimes.json')).toString(),
+);
+const NODE_VERSION_FOR_PREVIEW = parseInt(RUNTIMES.node[0]);
 
 /**
  * Run all registered benchmarks and append the results to a file.
