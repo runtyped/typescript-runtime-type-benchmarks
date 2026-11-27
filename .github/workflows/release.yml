@@ -30,11 +30,8 @@ jobs:
         #  - NODE_VERSIONS in app.tsx
         #  - NODE_VERSION_FOR_PREVIEW in main.ts
         node-version:
-          - 20.x
-          - 21.x
-          - 22.x
-          - 23.x
           - 24.x
+          - 26.x
 
     steps:
       - uses: actions/checkout@v4

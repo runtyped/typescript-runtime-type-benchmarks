@@ -47,7 +47,7 @@ function getRuntimeWithVersion() {
 const DOCS_DIR = join(pathFromStack().dirpath, '../../docs');
 const { RUNTIME, RUNTIME_VERSION } = getRuntimeWithVersion();
 const RUNTIME_FOR_PREVIEW = 'node';
-const NODE_VERSION_FOR_PREVIEW = 20;
+const NODE_VERSION_FOR_PREVIEW = 26;
 
 /**
  * Run all registered benchmarks and append the results to a file.

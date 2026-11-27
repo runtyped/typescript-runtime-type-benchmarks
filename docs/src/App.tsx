@@ -5,7 +5,7 @@ import { CHART } from './theme.js';
 
 // which results are attempted to load
 // the first is selected automatically
-const NODE_VERSIONS = [24, 23, 22, 21, 20];
+const NODE_VERSIONS = [26, 24];
 
 const BUN_VERSIONS = [1.2];
 
