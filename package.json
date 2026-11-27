@@ -135,7 +135,8 @@
   "overrides": {
     "@sinclair/typemap": {
       "zod": "$zod"
-    }
+    },
+    "buffer-equal-constant-time": "file:./shims/buffer-equal-constant-time"
   },
   "keywords": [
     "benchmarks",
