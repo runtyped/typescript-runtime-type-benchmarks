@@ -15,7 +15,7 @@
         "@mondrian-framework/model": "2.0.69",
         "@paseri/compiler": "npm:@jsr/paseri__compiler@0.7.7",
         "@paseri/paseri": "npm:@jsr/paseri__paseri@1.9.7",
-        "@runtyped/type": "3.1.1",
+        "@runtyped/type": "3.1.2",
         "@sapphire/shapeshift": "3.9.7",
         "@sinclair/typebox": "0.34.52",
         "@sinclair/typemap": "0.10.1",
@@ -506,7 +506,7 @@
 
     "@rollup/rollup-win32-x64-msvc": ["@rollup/rollup-win32-x64-msvc@4.40.1", "", { "os": "win32", "cpu": "x64" }, "sha512-ECyOuDeH3C1I8jH2MK1RtBJW+YPMvSfT0a5NN0nHfQYnDSJ6tUiZH3gzwVP5/Kfh/+Tt7tpWVF9LXNTnhTJ3kA=="],
 
-    "@runtyped/type": ["@runtyped/type@3.1.1", "", {}, "sha512-SVVSjQOE7MUTkvkxwbQxzCI/CQdMOgGJH21mmuvi20dAf5m0ALcts65SPQCROImxtiw5ek1lY7+y9+Dl2N7f3w=="],
+    "@runtyped/type": ["@runtyped/type@3.1.2", "", {}, "sha512-2Eft0NqjFtspCIJ6RIQvc2wMKeRQVKNUf432JN8RhwgM5obIa1UZ2XpoSlQBrRP5g0cqyGOMaffdHWshs+S1XQ=="],
 
     "@samchon/openapi": ["@samchon/openapi@4.7.1", "", {}, "sha512-+rkMlSKMt7l3KGWJVWUle1CXEm0vA8FIF2rufHl+T1gN/gGrTEhL1gDK3FHYf8Nl5XReK0r1vL6Q2QTMwQN7xQ=="],
 
