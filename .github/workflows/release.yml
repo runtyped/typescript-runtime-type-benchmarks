@@ -16,6 +16,11 @@ on:
       - package-lock.json
       - bun.lock
 
+# The push steps commit the benchmark results back to the repository. Newer
+# organizations and repositories default GITHUB_TOKEN to read-only access.
+permissions:
+  contents: write
+
 jobs:
   build:
     name: "Node ${{ matrix.node-version }}"

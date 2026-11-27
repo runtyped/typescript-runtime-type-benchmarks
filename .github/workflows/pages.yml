@@ -5,6 +5,15 @@ on:
   push:
     branches: [master]
 
+  # The Release workflow commits benchmark results with GITHUB_TOKEN, and
+  # pushes made with that token never trigger other workflows. Redeploy once
+  # it is done so the published page includes those results. On this event
+  # actions/checkout checks out the latest master, results commits included.
+  workflow_run:
+    workflows: [Release]
+    types: [completed]
+    branches: [master]
+
   workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
