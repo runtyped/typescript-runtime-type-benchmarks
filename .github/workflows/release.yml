@@ -74,7 +74,7 @@ jobs:
       - name: push
         uses: EndBug/add-and-commit@v9
         ## prevents forked repos from comitting results in PRs
-        if: github.repository == 'moltar/typescript-runtime-type-benchmarks'
+        if: github.repository == 'runtyped/typescript-runtime-type-benchmarks'
         with:
           author_name: ${{ env.GIT_COMMIT_AUTHOR_NAME }}
           author_email: ${{ env.GIT_COMMIT_AUTHOR_EMAIL }}
@@ -119,7 +119,7 @@ jobs:
       - name: push
         uses: EndBug/add-and-commit@v9
         ## prevents forked repos from comitting results in PRs
-        if: github.repository == 'moltar/typescript-runtime-type-benchmarks'
+        if: github.repository == 'runtyped/typescript-runtime-type-benchmarks'
         with:
           author_name: ${{ env.GIT_COMMIT_AUTHOR_NAME }}
           author_email: ${{ env.GIT_COMMIT_AUTHOR_EMAIL }}
@@ -166,7 +166,7 @@ jobs:
       - name: push
         uses: EndBug/add-and-commit@v9
         ## prevents forked repos from comitting results in PRs
-        if: github.repository == 'moltar/typescript-runtime-type-benchmarks'
+        if: github.repository == 'runtyped/typescript-runtime-type-benchmarks'
         with:
           author_name: ${{ env.GIT_COMMIT_AUTHOR_NAME }}
           author_email: ${{ env.GIT_COMMIT_AUTHOR_EMAIL }}
