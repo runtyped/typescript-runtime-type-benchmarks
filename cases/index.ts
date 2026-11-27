@@ -29,6 +29,7 @@ export const cases = [
   'rescript-schema',
   'rulr',
   'runtypes',
+  'runtyped',
   'sapphire-shapeshift',
   'simple-runtypes',
   'sinclair-typebox-ahead-of-time',

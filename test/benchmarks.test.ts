@@ -34,6 +34,7 @@ import '../cases/r-assign';
 import '../cases/rescript-schema';
 import '../cases/rulr';
 import '../cases/runtypes';
+import '../cases/runtyped';
 import '../cases/sapphire-shapeshift';
 import '../cases/simple-runtypes';
 import '../cases/sinclair-typebox-ahead-of-time';

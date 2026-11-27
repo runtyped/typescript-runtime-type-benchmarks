@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "name": "runtyped-case-compiler",
+  "description": "Isolates the runtyped TypeScript compiler, whose `tsc` bin would otherwise shadow the project's own `typescript` one.",
+  "devDependencies": {
+    "@runtyped/typescript": "3.1.1"
+  }
+}

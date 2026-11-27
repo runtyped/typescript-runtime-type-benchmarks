@@ -61,6 +61,11 @@ async function main() {
               stdio: 'inherit',
             });
           }
+          if (c === 'runtyped') {
+            childProcess.execSync('npm run compile:runtyped', {
+              stdio: 'inherit',
+            });
+          }
 
           const cmd = [...process.argv.slice(0, 2), 'run-internal', c];
 

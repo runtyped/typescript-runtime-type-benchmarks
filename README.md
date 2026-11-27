@@ -45,6 +45,7 @@
 * [rescript-schema](https://github.com/DZakh/rescript-schema)
 * [rulr](https://github.com/ryansmith94/rulr)
 * [runtypes](https://github.com/pelotom/runtypes)
+* [runtyped](https://github.com/runtyped/runtyped)
 * [@sapphire/shapeshift](https://github.com/sapphiredev/shapeshift)
 * [@sinclair/typebox](https://github.com/sinclairzx81/typebox)
 * [@sinclair/typemap](https://github.com/sinclairzx81/typemap)

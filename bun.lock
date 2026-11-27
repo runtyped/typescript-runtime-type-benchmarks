@@ -15,6 +15,7 @@
         "@mondrian-framework/model": "2.0.69",
         "@paseri/compiler": "npm:@jsr/paseri__compiler@0.7.7",
         "@paseri/paseri": "npm:@jsr/paseri__paseri@1.9.7",
+        "@runtyped/type": "3.1.1",
         "@sapphire/shapeshift": "3.9.7",
         "@sinclair/typebox": "0.34.52",
         "@sinclair/typemap": "0.10.1",
@@ -500,6 +501,8 @@
     "@rollup/rollup-win32-ia32-msvc": ["@rollup/rollup-win32-ia32-msvc@4.40.1", "", { "os": "win32", "cpu": "ia32" }, "sha512-DfcogW8N7Zg7llVEfpqWMZcaErKfsj9VvmfSyRjCyo4BI3wPEfrzTtJkZG6gKP/Z92wFm6rz2aDO7/JfiR/whA=="],
 
     "@rollup/rollup-win32-x64-msvc": ["@rollup/rollup-win32-x64-msvc@4.40.1", "", { "os": "win32", "cpu": "x64" }, "sha512-ECyOuDeH3C1I8jH2MK1RtBJW+YPMvSfT0a5NN0nHfQYnDSJ6tUiZH3gzwVP5/Kfh/+Tt7tpWVF9LXNTnhTJ3kA=="],
+
+    "@runtyped/type": ["@runtyped/type@3.1.1", "", {}, "sha512-SVVSjQOE7MUTkvkxwbQxzCI/CQdMOgGJH21mmuvi20dAf5m0ALcts65SPQCROImxtiw5ek1lY7+y9+Dl2N7f3w=="],
 
     "@samchon/openapi": ["@samchon/openapi@4.7.1", "", {}, "sha512-+rkMlSKMt7l3KGWJVWUle1CXEm0vA8FIF2rufHl+T1gN/gGrTEhL1gDK3FHYf8Nl5XReK0r1vL6Q2QTMwQN7xQ=="],
 
