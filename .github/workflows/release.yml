@@ -16,10 +16,11 @@ on:
       - package-lock.json
       - bun.lock
 
-# The push steps commit the benchmark results back to the repository. Newer
-# organizations and repositories default GITHUB_TOKEN to read-only access.
+# The benchmark jobs install and run many third-party packages, so they only
+# get read access. Only the publish job, which commits their results, can
+# write (newer organizations default GITHUB_TOKEN to read-only anyway).
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build:
@@ -73,17 +74,20 @@ jobs:
       - name: generate benchmarks with node
         run: ./start.sh NODE
 
-      - name: push
-        uses: EndBug/add-and-commit@v9
-        ## prevents forked repos from comitting results in PRs
-        if: github.repository == 'runtyped/typescript-runtime-type-benchmarks'
+      # Only this job's own result files: the checkout's copies of the other
+      # runtimes' results are stale and must not overwrite theirs.
+      - name: collect results
+        run: |
+          mkdir -p results-out
+          git ls-files --modified --others --exclude-standard docs/results \
+            | xargs -r cp -t results-out
+          ls -l results-out
+
+      - name: upload results
+        uses: actions/upload-artifact@v4
         with:
-          author_name: ${{ env.GIT_COMMIT_AUTHOR_NAME }}
-          author_email: ${{ env.GIT_COMMIT_AUTHOR_EMAIL }}
-          message: 'feat: ${{ matrix.node-version }} adds auto-generated benchmarks and bar graph'
-          push: true
-          fetch: true
-          pull: '--rebase --autostash'
+          name: results-node-${{ matrix.node-version }}
+          path: results-out/
   build-bun:
     name: "Bun ${{ matrix.bun-version }}"
 
@@ -118,17 +122,20 @@ jobs:
       - name: generate benchmarks with bun
         run: ./start.sh BUN
 
-      - name: push
-        uses: EndBug/add-and-commit@v9
-        ## prevents forked repos from comitting results in PRs
-        if: github.repository == 'runtyped/typescript-runtime-type-benchmarks'
+      # Only this job's own result files: the checkout's copies of the other
+      # runtimes' results are stale and must not overwrite theirs.
+      - name: collect results
+        run: |
+          mkdir -p results-out
+          git ls-files --modified --others --exclude-standard docs/results \
+            | xargs -r cp -t results-out
+          ls -l results-out
+
+      - name: upload results
+        uses: actions/upload-artifact@v4
         with:
-          author_name: ${{ env.GIT_COMMIT_AUTHOR_NAME }}
-          author_email: ${{ env.GIT_COMMIT_AUTHOR_EMAIL }}
-          message: 'feat: ${{ matrix.bun-version }} adds auto-generated benchmarks and bar graph'
-          push: true
-          fetch: true
-          pull: '--rebase --autostash'
+          name: results-bun-${{ matrix.bun-version }}
+          path: results-out/
   build-deno:
     name: "Deno ${{ matrix.deno-version }}"
 
@@ -165,14 +172,54 @@ jobs:
       - name: generate benchmarks with deno
         run: ./start.sh DENO
 
+      # Only this job's own result files: the checkout's copies of the other
+      # runtimes' results are stale and must not overwrite theirs.
+      - name: collect results
+        run: |
+          mkdir -p results-out
+          git ls-files --modified --others --exclude-standard docs/results \
+            | xargs -r cp -t results-out
+          ls -l results-out
+
+      - name: upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-deno-${{ matrix.deno-version }}
+          path: results-out/
+
+  # Commits every job's results in a single push. Pushing from each job raced:
+  # they run in parallel, and concurrent pushes to master get rejected.
+  publish:
+    name: Publish results
+
+    needs: [build, build-bun, build-deno]
+
+    # Publish whatever succeeded, as when each job pushed on its own. Also
+    # prevents forked repos from committing results.
+    if: ${{ !cancelled() && github.repository == 'runtyped/typescript-runtime-type-benchmarks' }}
+
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: download results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          merge-multiple: true
+          path: docs/results
+
       - name: push
         uses: EndBug/add-and-commit@v9
-        ## prevents forked repos from comitting results in PRs
-        if: github.repository == 'runtyped/typescript-runtime-type-benchmarks'
         with:
+          add: docs/results
           author_name: ${{ env.GIT_COMMIT_AUTHOR_NAME }}
           author_email: ${{ env.GIT_COMMIT_AUTHOR_EMAIL }}
-          message: 'feat: ${{ matrix.deno-version }} adds auto-generated benchmarks and bar graph'
+          message: 'feat: adds auto-generated benchmarks and bar graph'
           push: true
           fetch: true
           pull: '--rebase --autostash'
