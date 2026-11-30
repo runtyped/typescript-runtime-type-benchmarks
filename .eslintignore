@@ -7,3 +7,5 @@ cases/deepkit/build
 cases/type-predicate-generator/build
 cases/type-predicate-generator/src/index_guards.ts
 cases/runtyped/build
+cases/ata-aot/build
+cases/ata-aot/src/generated

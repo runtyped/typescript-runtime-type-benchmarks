@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "name": "typia-case-compiler",
+  "description": "Isolates the ttsc (TypeScript-Go) toolchain required by typia >= 15, which needs a newer `typescript` than the project's own.",
+  "devDependencies": {
+    "ttsc": "0.38.4",
+    "typescript": "7.0.2"
+  }
+}

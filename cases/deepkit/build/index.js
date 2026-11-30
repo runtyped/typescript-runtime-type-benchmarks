@@ -4,10 +4,16 @@ exports.assertLoose = assertLoose;
 exports.assertStrict = assertStrict;
 exports.parseStrict = parseStrict;
 exports.parseSafe = parseSafe;
+assertLoose.__type = ['input', 'assertLoose', 'P#2!)/"'];
+assertStrict.__type = ['assertStrict', 'P)/!'];
+parseStrict.__type = [() => __ΩToBeChecked, 'parseStrict', 'Pn!/"'];
+parseSafe.__type = ['input', () => __ΩToBeChecked, 'parseSafe', 'P#2!n"/#'];
+const Ωt0 = [() => __ΩToBeChecked, 'n!'];
+const Ωt1 = [() => __ΩToBeChecked, 'n!'];
 const type_1 = require("@deepkit/type");
 const __ΩToBeChecked = ['number', 'negNumber', 'maxNumber', 'string', 'longString', 'boolean', 'foo', 'num', 'bool', 'deeplyNested', 'ToBeChecked', 'P\'4!\'4"\'4#&4$&4%)4&P&4\'\'4()4)M4*Mw+y'];
-const isToBeChecked = (type_1.getValidatorFunction.Ω = [[() => __ΩToBeChecked, 'n!']], (0, type_1.getValidatorFunction)());
-const safeToBeChecked = (type_1.castFunction.Ω = [[() => __ΩToBeChecked, 'n!']], (0, type_1.castFunction)());
+const isToBeChecked = (0, type_1.getValidatorFunction)(void 0, Ωt0);
+const safeToBeChecked = (0, type_1.castFunction)(void 0, void 0, Ωt1);
 /**
  * Check that an object conforms to the schema.
  *
@@ -23,7 +29,6 @@ function assertLoose(input) {
         throw new Error('wrong type.');
     return true;
 }
-assertLoose.__type = ['input', 'assertLoose', 'P#2!)/"'];
 /**
  * Check that an object conforms to the schema.
  *
@@ -32,14 +37,12 @@ assertLoose.__type = ['input', 'assertLoose', 'P#2!)/"'];
 function assertStrict() {
     throw new Error('not supported.');
 }
-assertStrict.__type = ['assertStrict', 'P)/!'];
 /**
  * Like parseSafe but throw on unknown (extra) keys in objects.
  */
 function parseStrict() {
     throw new Error('not supported.');
 }
-parseStrict.__type = [() => __ΩToBeChecked, 'parseStrict', 'Pn!/"'];
 /**
  * Validate and ignore unknown keys, removing them from the result.
  *
@@ -50,5 +53,4 @@ parseStrict.__type = [() => __ΩToBeChecked, 'parseStrict', 'Pn!/"'];
 function parseSafe(input) {
     return safeToBeChecked(input);
 }
-parseSafe.__type = ['input', () => __ΩToBeChecked, 'parseSafe', 'P#2!n"/#'];
 //# sourceMappingURL=index.js.map
