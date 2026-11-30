@@ -1,8 +1,0 @@
-{
-  "name": "buffer-equal-constant-time",
-  "version": "1.0.1",
-  "private": true,
-  "description": "Node.js 26 compatible stand-in for buffer-equal-constant-time@1.0.1, see index.js.",
-  "main": "index.js",
-  "license": "MIT"
-}

@@ -41,23 +41,8 @@ async function main() {
               stdio: 'inherit',
             });
           }
-          if (c === 'ts-auto-guard') {
-            childProcess.execSync('npm run compile:ts-auto-guard', {
-              stdio: 'inherit',
-            });
-          }
           if (c === 'type-predicate-generator') {
             childProcess.execSync('npm run compile:type-predicate-generator', {
-              stdio: 'inherit',
-            });
-          }
-          if (c === 'paseri') {
-            childProcess.execSync('npm run compile:paseri', {
-              stdio: 'inherit',
-            });
-          }
-          if (c === 'paseri-aot') {
-            childProcess.execSync('npm run compile:paseri-aot', {
               stdio: 'inherit',
             });
           }
