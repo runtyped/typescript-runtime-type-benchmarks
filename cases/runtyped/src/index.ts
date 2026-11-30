@@ -26,10 +26,10 @@ export interface ToBeChecked {
 }
 
 // Allows unknown keys.
-const isLoose = typeGuard<ToBeChecked>();
+export const isLoose = typeGuard<ToBeChecked>();
 
 // Rejects unknown keys, nested objects included.
-const isStrict = typeGuardStrict<ToBeChecked>();
+export const isStrict = typeGuardStrict<ToBeChecked>();
 
 // Builds a fresh object holding the declared properties only. It is run on
 // data that already passed `isLoose`, so its (loose, coercing) conversions
@@ -37,22 +37,7 @@ const isStrict = typeGuardStrict<ToBeChecked>();
 // in this benchmark does.
 const strip = deserializeFunction<ToBeChecked>();
 
-export function assertLoose(input: unknown): boolean {
-  if (!isLoose(input)) throw new Error('wrong type.');
-  return true;
-}
-
-export function assertStrict(input: unknown): boolean {
-  if (!isStrict(input)) throw new Error('wrong type.');
-  return true;
-}
-
 export function parseSafe(input: unknown): ToBeChecked {
   if (!isLoose(input)) throw new Error('wrong type.');
   return strip(input);
-}
-
-export function parseStrict(input: unknown): ToBeChecked {
-  if (!isStrict(input)) throw new Error('wrong type.');
-  return input;
 }
