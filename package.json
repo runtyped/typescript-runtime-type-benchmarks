@@ -31,7 +31,7 @@
     "@deepkit/core": "1.1.0",
     "@deepkit/type": "1.1.0",
     "@deepkit/type-compiler": "1.1.0",
-    "@runtyped/type": "3.1.2",
+    "@runtyped/type": "3.1.3",
     "@sinclair/typebox": "0.34.52",
     "@types/benchmark": "2.1.5",
     "ajv": "8.20.0",
