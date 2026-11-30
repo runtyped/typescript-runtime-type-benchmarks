@@ -1,170 +1,171 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="843" height="254" class="marks">
     <path fill="#fff" d="M0 0h843v254H0z"/>
     <g fill="none" stroke-miterlimit="10" aria-roledescription="group mark container" class="mark-group role-frame root">
-        <path d="M206 42" aria-hidden="true" class="background"/>
+        <path d="M199 42" aria-hidden="true" class="background"/>
         <g aria-roledescription="group mark container" class="mark-group role-scope child__Safe_Parsing_group">
-            <path stroke="#ddd" d="M206.5 42.5h200v60h-200Z" aria-hidden="true" class="background"/>
+            <path stroke="#ddd" d="M199.5 42.5h200v60h-200Z" aria-hidden="true" class="background"/>
             <g aria-hidden="true" class="mark-group role-axis">
-                <path d="M206.5 102.5" aria-hidden="true" class="background" pointer-events="none"/>
+                <path d="M199.5 102.5" aria-hidden="true" class="background" pointer-events="none"/>
                 <g stroke="#ddd" class="mark-rule role-axis-grid" pointer-events="none">
-                    <path d="M206.5 102.5v-60M235.5 102.5v-60M263.5 102.5v-60M292.5 102.5v-60M320.5 102.5v-60M349.5 102.5v-60M377.5 102.5v-60M406.5 102.5v-60"/>
+                    <path d="M199.5 102.5v-60M230.5 102.5v-60M261.5 102.5v-60M291.5 102.5v-60M322.5 102.5v-60M353.5 102.5v-60M384.5 102.5v-60"/>
                 </g>
             </g>
-            <g aria-label="X-axis titled 'Safe Parsing' for a linear scale with values from 0 to 70,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M206.5 102.5" aria-hidden="true" class="background"/>
+            <g aria-label="X-axis titled 'Safe Parsing' for a linear scale with values from 0 to 65,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
+                <path d="M199.5 102.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M206.5 102.5v5M235.5 102.5v5M263.5 102.5v5M292.5 102.5v5M320.5 102.5v5M349.5 102.5v5M377.5 102.5v5M406.5 102.5v5"/>
+                    <path d="M199.5 102.5v5M230.5 102.5v5M261.5 102.5v5M291.5 102.5v5M322.5 102.5v5M353.5 102.5v5M384.5 102.5v5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10">
-                    <text transform="translate(206.5 117.5)">0</text>
-                    <text text-anchor="end" transform="translate(406.5 117.5)">70,000,000</text>
+                    <text transform="translate(199.5 117.5)">0</text>
+                    <text text-anchor="middle" transform="translate(384.115 117.5)">60,000,000</text>
                 </g>
-                <path stroke="#888" d="M206.5 102.5h200" class="mark-rule role-axis-domain"/>
-                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(306.5 132.5)">Safe Parsing</text>
+                <path stroke="#888" d="M199.5 102.5h200" class="mark-rule role-axis-domain"/>
+                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(299.5 132.5)">Safe Parsing</text>
             </g>
             <g aria-label="Y-axis for a discrete scale with 4 values: typia, ata-(ahead-of-time), zod (compiled), (median)" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M206.5 42.5" aria-hidden="true" class="background"/>
+                <path d="M199.5 42.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M206.5 49.5h-5M206.5 64.5h-5M206.5 79.5h-5M206.5 94.5h-5"/>
+                    <path d="M199.5 49.5h-5M199.5 64.5h-5M199.5 79.5h-5M199.5 94.5h-5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10" text-anchor="end">
-                    <text transform="translate(199.5 52.5)">typia</text>
-                    <text transform="translate(199.5 67.5)">ata-(ahead-of-time)</text>
-                    <text transform="translate(199.5 82.5)">zod (compiled)</text>
-                    <text transform="translate(199.5 97.5)">(median)</text>
+                    <text transform="translate(192.5 52.5)">typia</text>
+                    <text transform="translate(192.5 67.5)">ata-(ahead-of-time)</text>
+                    <text transform="translate(192.5 82.5)">zod (compiled)</text>
+                    <text transform="translate(192.5 97.5)">(median)</text>
                 </g>
-                <path stroke="#888" d="M206.5 42.5v60" class="mark-rule role-axis-domain"/>
+                <path stroke="#888" d="M199.5 42.5v60" class="mark-rule role-axis-domain"/>
             </g>
             <g aria-roledescription="rect mark container" class="mark-rect role-mark child__Safe_Parsing_marks">
-                <path fill="#eeca3b" d="M206 42.75h192.717v13.5H206Z" aria-label="Safe Parsing: 67450879; name: typia" aria-roledescription="bar"/>
-                <path fill="#72b7b2" d="M206 57.75h186.426v13.5H206Z" aria-label="Safe Parsing: 65249251; name: ata-(ahead-of-time)" aria-roledescription="bar"/>
-                <path fill="#b279a2" d="M206 72.75h183.985v13.5H206Z" aria-label="Safe Parsing: 64394908; name: zod (compiled)" aria-roledescription="bar"/>
-                <path fill="#4c78a8" d="M206 87.75h165.88v13.5H206Z" aria-label="Safe Parsing: 58057731; name: (median)" aria-roledescription="bar"/>
+                <path fill="#eeca3b" d="M199 42.75h187.536v13.5H199Z" aria-label="Safe Parsing: 60949287; name: typia" aria-roledescription="bar"/>
+                <path fill="#f58518" d="M199 57.75h181.8v13.5H199Z" aria-label="Safe Parsing: 59084913; name: ata-(ahead-of-time)" aria-roledescription="bar"/>
+                <path fill="#b279a2" d="M199 72.75h182.435v13.5H199Z" aria-label="Safe Parsing: 59291248; name: zod (compiled)" aria-roledescription="bar"/>
+                <path fill="#4c78a8" d="M199 87.75h161.079v13.5H199Z" aria-label="Safe Parsing: 52350687.5; name: (median)" aria-roledescription="bar"/>
             </g>
         </g>
         <g aria-roledescription="group mark container" class="mark-group role-scope child__Strict_Parsing_group">
-            <path stroke="#ddd" d="M619.5 42.5h200v60h-200Z" aria-hidden="true" class="background"/>
+            <path stroke="#ddd" d="M605.5 42.5h200v60h-200Z" aria-hidden="true" class="background"/>
             <g aria-hidden="true" class="mark-group role-axis">
-                <path d="M619.5 102.5" aria-hidden="true" class="background" pointer-events="none"/>
+                <path d="M605.5 102.5" aria-hidden="true" class="background" pointer-events="none"/>
                 <g stroke="#ddd" class="mark-rule role-axis-grid" pointer-events="none">
-                    <path d="M619.5 102.5v-60M669.5 102.5v-60M719.5 102.5v-60M769.5 102.5v-60M819.5 102.5v-60"/>
+                    <path d="M605.5 102.5v-60M645.5 102.5v-60M685.5 102.5v-60M725.5 102.5v-60M765.5 102.5v-60M805.5 102.5v-60"/>
                 </g>
             </g>
-            <g aria-label="X-axis titled 'Strict Parsing' for a linear scale with values from 0 to 80,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M619.5 102.5" aria-hidden="true" class="background"/>
+            <g aria-label="X-axis titled 'Strict Parsing' for a linear scale with values from 0 to 50,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
+                <path d="M605.5 102.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M619.5 102.5v5M669.5 102.5v5M719.5 102.5v5M769.5 102.5v5M819.5 102.5v5"/>
+                    <path d="M605.5 102.5v5M645.5 102.5v5M685.5 102.5v5M725.5 102.5v5M765.5 102.5v5M805.5 102.5v5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10">
-                    <text transform="translate(619.5 117.5)">0</text>
-                    <text text-anchor="end" transform="translate(819.5 117.5)">80,000,000</text>
+                    <text transform="translate(605.5 117.5)">0</text>
+                    <text text-anchor="middle" transform="translate(685.5 117.5)">20,000,000</text>
+                    <text text-anchor="middle" transform="translate(765.5 117.5)">40,000,000</text>
                 </g>
-                <path stroke="#888" d="M619.5 102.5h200" class="mark-rule role-axis-domain"/>
-                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(719.5 132.5)">Strict Parsing</text>
+                <path stroke="#888" d="M605.5 102.5h200" class="mark-rule role-axis-domain"/>
+                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(705.5 132.5)">Strict Parsing</text>
             </g>
-            <g aria-label="Y-axis for a discrete scale with 4 values: ts-runtime-checks, ata-(ahead-of-time), ata, (median)" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M619.5 42.5" aria-hidden="true" class="background"/>
+            <g aria-label="Y-axis for a discrete scale with 4 values: typia, runtyped, ata-(ahead-of-time), (median)" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
+                <path d="M605.5 42.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M619.5 49.5h-5M619.5 64.5h-5M619.5 79.5h-5M619.5 94.5h-5"/>
+                    <path d="M605.5 49.5h-5M605.5 64.5h-5M605.5 79.5h-5M605.5 94.5h-5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10" text-anchor="end">
-                    <text transform="translate(612.5 52.5)">ts-runtime-checks</text>
-                    <text transform="translate(612.5 67.5)">ata-(ahead-of-time)</text>
-                    <text transform="translate(612.5 82.5)">ata</text>
-                    <text transform="translate(612.5 97.5)">(median)</text>
+                    <text transform="translate(598.5 52.5)">typia</text>
+                    <text transform="translate(598.5 67.5)">runtyped</text>
+                    <text transform="translate(598.5 82.5)">ata-(ahead-of-time)</text>
+                    <text transform="translate(598.5 97.5)">(median)</text>
                 </g>
-                <path stroke="#888" d="M619.5 42.5v60" class="mark-rule role-axis-domain"/>
+                <path stroke="#888" d="M605.5 42.5v60" class="mark-rule role-axis-domain"/>
             </g>
             <g aria-roledescription="rect mark container" class="mark-rect role-mark child__Strict_Parsing_marks">
-                <path fill="#54a24b" d="M619 42.75h142.799v13.5H619Z" aria-label="Strict Parsing: 57119431; name: ts-runtime-checks" aria-roledescription="bar"/>
-                <path fill="#72b7b2" d="M619 57.75h179.127v13.5H619Z" aria-label="Strict Parsing: 71650689; name: ata-(ahead-of-time)" aria-roledescription="bar"/>
-                <path fill="#e45756" d="M619 72.75h182.553v13.5H619Z" aria-label="Strict Parsing: 73021014; name: ata" aria-roledescription="bar"/>
-                <path fill="#4c78a8" d="M619 87.75h137.616v13.5H619Z" aria-label="Strict Parsing: 55046557; name: (median)" aria-roledescription="bar"/>
+                <path fill="#eeca3b" d="M605 42.75h196.932v13.5H605Z" aria-label="Strict Parsing: 49233078; name: typia" aria-roledescription="bar"/>
+                <path fill="#e45756" d="M605 57.75h191.346v13.5H605Z" aria-label="Strict Parsing: 47836426; name: runtyped" aria-roledescription="bar"/>
+                <path fill="#f58518" d="M605 72.75h178.21v13.5H605Z" aria-label="Strict Parsing: 44552630; name: ata-(ahead-of-time)" aria-roledescription="bar"/>
+                <path fill="#4c78a8" d="M605 87.75h155.147v13.5H605Z" aria-label="Strict Parsing: 38786659; name: (median)" aria-roledescription="bar"/>
             </g>
         </g>
         <g aria-roledescription="group mark container" class="mark-group role-scope child__Loose_Assertion_group">
-            <path stroke="#ddd" d="M206.5 156.5h200v60h-200Z" aria-hidden="true" class="background"/>
+            <path stroke="#ddd" d="M199.5 156.5h200v60h-200Z" aria-hidden="true" class="background"/>
             <g aria-hidden="true" class="mark-group role-axis">
-                <path d="M206.5 216.5" aria-hidden="true" class="background" pointer-events="none"/>
+                <path d="M199.5 216.5" aria-hidden="true" class="background" pointer-events="none"/>
                 <g stroke="#ddd" class="mark-rule role-axis-grid" pointer-events="none">
-                    <path d="M206.5 216.5v-60M269.5 216.5v-60M331.5 216.5v-60M394.5 216.5v-60"/>
+                    <path d="M199.5 216.5v-60M232.5 216.5v-60M266.5 216.5v-60M299.5 216.5v-60M332.5 216.5v-60M366.5 216.5v-60M399.5 216.5v-60"/>
                 </g>
             </g>
-            <g aria-label="X-axis titled 'Loose Assertion' for a linear scale with values from 0 to 160,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M206.5 216.5" aria-hidden="true" class="background"/>
+            <g aria-label="X-axis titled 'Loose Assertion' for a linear scale with values from 0 to 120,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
+                <path d="M199.5 216.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M206.5 216.5v5M269.5 216.5v5M331.5 216.5v5M394.5 216.5v5"/>
+                    <path d="M199.5 216.5v5M232.5 216.5v5M266.5 216.5v5M299.5 216.5v5M332.5 216.5v5M366.5 216.5v5M399.5 216.5v5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10">
-                    <text transform="translate(206.5 231.5)">0</text>
-                    <text text-anchor="middle" transform="translate(394 231.5)">150,000,000</text>
+                    <text transform="translate(199.5 231.5)">0</text>
+                    <text text-anchor="end" transform="translate(399.5 231.5)">120,000,000</text>
                 </g>
-                <path stroke="#888" d="M206.5 216.5h200" class="mark-rule role-axis-domain"/>
-                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(306.5 246.5)">Loose Assertion</text>
+                <path stroke="#888" d="M199.5 216.5h200" class="mark-rule role-axis-domain"/>
+                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(299.5 246.5)">Loose Assertion</text>
             </g>
-            <g aria-label="Y-axis for a discrete scale with 4 values: ts-runtime-checks, typia, @sinclair/typebox-(ahead-of-time), (median)" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M206.5 156.5" aria-hidden="true" class="background"/>
+            <g aria-label="Y-axis for a discrete scale with 4 values: ts-runtime-checks, type-predicate-generator, typia, (median)" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
+                <path d="M199.5 156.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M206.5 163.5h-5M206.5 178.5h-5M206.5 193.5h-5M206.5 208.5h-5"/>
+                    <path d="M199.5 163.5h-5M199.5 178.5h-5M199.5 193.5h-5M199.5 208.5h-5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10" text-anchor="end">
-                    <text transform="translate(199.5 166.5)">ts-runtime-checks</text>
-                    <text transform="translate(199.5 181.5)">typia</text>
-                    <text transform="translate(199.5 196.5)">@sinclair/typebox-(ah…</text>
-                    <text transform="translate(199.5 211.5)">(median)</text>
+                    <text transform="translate(192.5 166.5)">ts-runtime-checks</text>
+                    <text transform="translate(192.5 181.5)">type-predicate-genera…</text>
+                    <text transform="translate(192.5 196.5)">typia</text>
+                    <text transform="translate(192.5 211.5)">(median)</text>
                 </g>
-                <path stroke="#888" d="M206.5 156.5v60" class="mark-rule role-axis-domain"/>
+                <path stroke="#888" d="M199.5 156.5v60" class="mark-rule role-axis-domain"/>
             </g>
             <g aria-roledescription="rect mark container" class="mark-rect role-mark child__Loose_Assertion_marks">
-                <path fill="#54a24b" d="M206 156.75h177.36v13.5H206Z" aria-label="Loose Assertion: 141887846; name: ts-runtime-checks" aria-roledescription="bar"/>
-                <path fill="#eeca3b" d="M206 171.75h173.31v13.5H206Z" aria-label="Loose Assertion: 138648488; name: typia" aria-roledescription="bar"/>
-                <path fill="#f58518" d="M206 186.75h171.384v13.5H206Z" aria-label="Loose Assertion: 137107393; name: @sinclair/typebox-(ahead-of-time)" aria-roledescription="bar"/>
-                <path fill="#4c78a8" d="M206 201.75h166.668v13.5H206Z" aria-label="Loose Assertion: 133334754; name: (median)" aria-roledescription="bar"/>
+                <path fill="#72b7b2" d="M199 156.75h197.707v13.5H199Z" aria-label="Loose Assertion: 118623931; name: ts-runtime-checks" aria-roledescription="bar"/>
+                <path fill="#54a24b" d="M199 171.75h192.546v13.5H199Z" aria-label="Loose Assertion: 115527486; name: type-predicate-generator" aria-roledescription="bar"/>
+                <path fill="#eeca3b" d="M199 186.75h187.84v13.5H199Z" aria-label="Loose Assertion: 112703781; name: typia" aria-roledescription="bar"/>
+                <path fill="#4c78a8" d="M199 201.75h177.713v13.5H199Z" aria-label="Loose Assertion: 106627961; name: (median)" aria-roledescription="bar"/>
             </g>
         </g>
         <g aria-roledescription="group mark container" class="mark-group role-scope child__Strict_Assertion_group">
-            <path stroke="#ddd" d="M619.5 156.5h200v60h-200Z" aria-hidden="true" class="background"/>
+            <path stroke="#ddd" d="M605.5 156.5h200v60h-200Z" aria-hidden="true" class="background"/>
             <g aria-hidden="true" class="mark-group role-axis">
-                <path d="M619.5 216.5" aria-hidden="true" class="background" pointer-events="none"/>
+                <path d="M605.5 216.5" aria-hidden="true" class="background" pointer-events="none"/>
                 <g stroke="#ddd" class="mark-rule role-axis-grid" pointer-events="none">
-                    <path d="M619.5 216.5v-60M669.5 216.5v-60M719.5 216.5v-60M769.5 216.5v-60M819.5 216.5v-60"/>
+                    <path d="M605.5 216.5v-60M641.5 216.5v-60M678.5 216.5v-60M714.5 216.5v-60M750.5 216.5v-60M787.5 216.5v-60"/>
                 </g>
             </g>
-            <g aria-label="X-axis titled 'Strict Assertion' for a linear scale with values from 0 to 80,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M619.5 216.5" aria-hidden="true" class="background"/>
+            <g aria-label="X-axis titled 'Strict Assertion' for a linear scale with values from 0 to 55,000,000" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
+                <path d="M605.5 216.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M619.5 216.5v5M669.5 216.5v5M719.5 216.5v5M769.5 216.5v5M819.5 216.5v5"/>
+                    <path d="M605.5 216.5v5M641.5 216.5v5M678.5 216.5v5M714.5 216.5v5M750.5 216.5v5M787.5 216.5v5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10">
-                    <text transform="translate(619.5 231.5)">0</text>
-                    <text text-anchor="end" transform="translate(819.5 231.5)">80,000,000</text>
+                    <text transform="translate(605.5 231.5)">0</text>
+                    <text text-anchor="middle" transform="translate(787.318 231.5)">50,000,000</text>
                 </g>
-                <path stroke="#888" d="M619.5 216.5h200" class="mark-rule role-axis-domain"/>
-                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(719.5 246.5)">Strict Assertion</text>
+                <path stroke="#888" d="M605.5 216.5h200" class="mark-rule role-axis-domain"/>
+                <text fill="#000" class="mark-text role-axis-title" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" transform="translate(705.5 246.5)">Strict Assertion</text>
             </g>
-            <g aria-label="Y-axis for a discrete scale with 4 values: ts-runtime-checks, ata-(ahead-of-time), ata, (median)" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
-                <path d="M619.5 156.5" aria-hidden="true" class="background"/>
+            <g aria-label="Y-axis for a discrete scale with 4 values: typia, runtyped, ata-(ahead-of-time), (median)" aria-roledescription="axis" class="mark-group role-axis" pointer-events="none">
+                <path d="M605.5 156.5" aria-hidden="true" class="background"/>
                 <g stroke="#888" class="mark-rule role-axis-tick">
-                    <path d="M619.5 163.5h-5M619.5 178.5h-5M619.5 193.5h-5M619.5 208.5h-5"/>
+                    <path d="M605.5 163.5h-5M605.5 178.5h-5M605.5 193.5h-5M605.5 208.5h-5"/>
                 </g>
                 <g fill="#000" class="mark-text role-axis-label" font-family="sans-serif" font-size="10" text-anchor="end">
-                    <text transform="translate(612.5 166.5)">ts-runtime-checks</text>
-                    <text transform="translate(612.5 181.5)">ata-(ahead-of-time)</text>
-                    <text transform="translate(612.5 196.5)">ata</text>
-                    <text transform="translate(612.5 211.5)">(median)</text>
+                    <text transform="translate(598.5 166.5)">typia</text>
+                    <text transform="translate(598.5 181.5)">runtyped</text>
+                    <text transform="translate(598.5 196.5)">ata-(ahead-of-time)</text>
+                    <text transform="translate(598.5 211.5)">(median)</text>
                 </g>
-                <path stroke="#888" d="M619.5 156.5v60" class="mark-rule role-axis-domain"/>
+                <path stroke="#888" d="M605.5 156.5v60" class="mark-rule role-axis-domain"/>
             </g>
             <g aria-roledescription="rect mark container" class="mark-rect role-mark child__Strict_Assertion_marks">
-                <path fill="#54a24b" d="M619 156.75h144.506v13.5H619Z" aria-label="Strict Assertion: 57802315; name: ts-runtime-checks" aria-roledescription="bar"/>
-                <path fill="#72b7b2" d="M619 171.75h188.272v13.5H619Z" aria-label="Strict Assertion: 75308930; name: ata-(ahead-of-time)" aria-roledescription="bar"/>
-                <path fill="#e45756" d="M619 186.75h187.614v13.5H619Z" aria-label="Strict Assertion: 75045477; name: ata" aria-roledescription="bar"/>
-                <path fill="#4c78a8" d="M619 201.75h134.779v13.5H619Z" aria-label="Strict Assertion: 53911590; name: (median)" aria-roledescription="bar"/>
+                <path fill="#eeca3b" d="M605 156.75h184.992v13.5H605Z" aria-label="Strict Assertion: 50872766; name: typia" aria-roledescription="bar"/>
+                <path fill="#e45756" d="M605 171.75h181.12v13.5H605Z" aria-label="Strict Assertion: 49808041; name: runtyped" aria-roledescription="bar"/>
+                <path fill="#f58518" d="M605 186.75h177.438v13.5H605Z" aria-label="Strict Assertion: 48795426; name: ata-(ahead-of-time)" aria-roledescription="bar"/>
+                <path fill="#4c78a8" d="M605 201.75h143.901v13.5H605Z" aria-label="Strict Assertion: 39572812; name: (median)" aria-roledescription="bar"/>
             </g>
         </g>
         <g class="mark-group role-title">
-            <path d="M421.5 5" aria-hidden="true" class="background" pointer-events="none"/>
-            <text fill="#000" aria-label="Title text 'Top 3 packages for each benchmark + median, (ops count, better ⯈)'" aria-roledescription="title" class="mark-text role-title-text" font-family="sans-serif" font-size="16" pointer-events="none" text-anchor="middle" transform="translate(421.5 18)">Top 3 packages for each benchmark + median, (ops count, better ⯈)</text>
+            <path d="M421.41 5" aria-hidden="true" class="background" pointer-events="none"/>
+            <text fill="#000" aria-label="Title text 'Top 3 packages for each benchmark + median, (ops count, better ⯈)'" aria-roledescription="title" class="mark-text role-title-text" font-family="sans-serif" font-size="16" pointer-events="none" text-anchor="middle" transform="translate(421.41 18)">Top 3 packages for each benchmark + median, (ops count, better ⯈)</text>
         </g>
     </g>
 </svg>
