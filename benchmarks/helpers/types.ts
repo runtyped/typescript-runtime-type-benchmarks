@@ -43,6 +43,8 @@ export type UnknownData = any;
 
 export interface BenchmarkResult {
   name: string;
+  // installed version of the benchmarked npm package
+  version?: string;
   benchmark: string;
   runtime: string;
   runtimeVersion: string;

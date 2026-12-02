@@ -2,6 +2,7 @@ import { add, complete, cycle, suite } from 'benny';
 import { readFileSync, writeFileSync, existsSync, unlinkSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { writePreviewGraph } from './graph';
+import { getModuleVersion } from './packages';
 import { getRegisteredBenchmarks } from './register';
 import type { BenchmarkCase, BenchmarkResult } from './types';
 
@@ -44,7 +45,8 @@ function getRuntimeWithVersion() {
   return { RUNTIME: 'node', RUNTIME_VERSION: process.version };
 }
 
-const DOCS_DIR = join(pathFromStack().dirpath, '../../docs');
+const ROOT_DIR = join(pathFromStack().dirpath, '../..');
+const DOCS_DIR = join(ROOT_DIR, 'docs');
 const { RUNTIME, RUNTIME_VERSION } = getRuntimeWithVersion();
 const RUNTIME_FOR_PREVIEW = 'node';
 
@@ -72,6 +74,7 @@ export async function runAllBenchmarks() {
       allResults.push({
         benchmark,
         name,
+        version: getModuleVersion(ROOT_DIR, name),
         ops,
         margin,
         runtime: RUNTIME,

@@ -20,6 +20,8 @@ interface BenchmarkResponse {
 
 interface BenchmarkResult {
   name: string;
+  // tested package version, missing in results recorded before it was tracked
+  version?: string;
   benchmark: string;
   runtimeVersion: string;
   ops: number;
@@ -122,6 +124,7 @@ function normalizePartialValues(values: BenchmarkResult[]): BenchmarkResult[] {
       normalized.push({
         benchmark,
         name,
+        version: results[0].version,
         margin: 0,
         runtimeVersion,
         ops: 0,
@@ -371,16 +374,48 @@ async function graph({
     );
   }
 
+  // label each library with the package version it was tested at, on a line of
+  // its own so that truncating a long name never hides it; should the selected
+  // runtimes have tested different versions, list them all
+  const versionsByName = new Map<string, Set<string>>();
+
+  sortedValues.forEach(v => {
+    if (!versionsByName.has(v.name)) {
+      versionsByName.set(v.name, new Set());
+    }
+
+    if (v.version) {
+      versionsByName.get(v.name)!.add(v.version);
+    }
+  });
+
+  const labelsByName = new Map<string, string>();
+
+  versionsByName.forEach((versions, name) => {
+    labelsByName.set(
+      name,
+      versions.size ? `${name}\nv${[...versions].join(' / v')}` : name
+    );
+  });
+
+  const labelledValues = [...valuesNodejs, ...valuesBun, ...valuesDeno].map(
+    v => ({ ...v, label: labelsByName.get(v.name) ?? v.name })
+  );
+
   // remove duplicates not sure whether vega-lite can handle that
   const sortedNames: string[] = [];
 
-  new Set(sortedValues.map(b => b.name)).forEach(n => sortedNames.push(n));
+  new Set(sortedValues.map(b => labelsByName.get(b.name) ?? b.name)).forEach(
+    n => sortedNames.push(n)
+  );
 
   // measure the two text columns vega puts either side of the bars, so the
   // plot fills the card exactly: no dead gutter, no value label past the edge
   const allValues = [...valuesNodejs, ...valuesBun, ...valuesDeno];
   const nameWidth = Math.max(
-    ...sortedNames.map(n => measureText(n, `600 12.5px ${chart.font}`))
+    ...sortedNames.flatMap(n =>
+      n.split('\n').map(line => measureText(line, `600 12.5px ${chart.font}`))
+    )
   );
   const valueWidth = Math.max(
     ...allValues.map(v => measureText(v.opsLabel, `9.5px ${chart.monoFont}`))
@@ -414,9 +449,12 @@ async function graph({
 
     const vegaSpec = vegaLite.compile({
       data: {
-        values: [...valuesNodejs, ...valuesBun, ...valuesDeno],
+        values: labelledValues,
       },
-      height: { step: 16 / versionCount },
+      // each library row must have room for its two-line label
+      height: {
+        step: Math.max(16, 32 / selectedBenchmarks.length) / versionCount,
+      },
       spacing: 10,
       background: 'transparent', // no white graphs for dark mode users
       config: {
@@ -439,7 +477,7 @@ async function graph({
       },
       facet: {
         row: {
-          field: 'name',
+          field: 'label',
           title: null,
           header: {
             labelAngle: 0,
@@ -447,6 +485,8 @@ async function graph({
             labelAnchor: 'middle',
             labelAlign: 'left',
             labelFontSize: 12.5,
+            labelLineHeight: 15,
+            labelExpr: "split(datum.value, '\\n')",
             labelLimit,
           },
           sort: sortedNames,
